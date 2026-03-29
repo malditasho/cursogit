@@ -4,7 +4,8 @@
 <title>NotriFrontera - Malditasho</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="images/favicon.png" type="image/png" />
-	
+<script src="js/script.js"></script>	
+
 <style>
 /* Estilos para el iframe */
 body, html {
@@ -26,6 +27,8 @@ body, html {
 <body>
 
 <div class="iframe-container">
+
+<button onclick="hola()">Hola Mundo</button>
 
   <iframe src="https://app.powerbi.com/view?r=eyJrIjoiYWQ4ZGRmYjItYjhkYi00MjE4LWFiNzEtNGE5YTBjNzY5YTNlIiwidCI6IjY0YTE2NTg5LWQ4ZTMtNGNiZC04MmUwLWM5OWM3NGY0NzQ4NiIsImMiOjR9"></iframe>
 
