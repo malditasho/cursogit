@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<title>NotriFrontera - Sistema de Monitoreo Epidemiológico de casos de tuberculosis y enfermedades de arbovirosis en la frontera entre Perú, Colombia y Brasil</title>
+<title>NotriFrontera - Malditasho</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="images/favicon.png" type="image/png" />
 	
